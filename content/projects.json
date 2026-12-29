@@ -196,6 +196,25 @@
       "s": "L'étude propose un système intégré de gestion des déchets solides pour la ville de Sabou et ses environs, à l'horizon 2040. Trois filières ont été comparées : compostage, pavés à base de plastique recyclé et méthanisation. Le compostage est retenu, avec un score de 78/100 et une rentabilité positive.",
       "t": "Projet Intégrateur: conception d'un système de gestion des déchets solides de la commune de Sabou",
       "u": "Kobo Collect, QGIS, Google Earth, Excel et Word."
+    },
+    {
+      "draft": false,
+      "c": "Les périmètres irrigués sont confrontés à des contraintes liées aux pertes d'eau, à la gestion des infrastructures et à l'efficacité de la distribution de la ressource. Cette étude s'inscrit dans une démarche d'amélioration des performances techniques et organisationnelles du périmètre de Kombissiri, au Burkina Faso.",
+      "media": [
+        {
+          "k": "photo",
+          "video_file": "/Portfolio/uploads/diagnostic-des-aménagments-2-.jpeg",
+          "cap": "Visite du site"
+        }
+      ],
+      "f": "D",
+      "k": "Diagnostic des aménagements hydro-agricoles · Hydraulique agricole · Irrigation localisée · Dimensionnement hydraulique · Analyse des performances · Gestion de l'eau.",
+      "l": "- Identification des principales insuffisances techniques et organisationnelles du périmètre.\n- Mise en évidence des contraintes liées aux pertes d'eau et à la gestion du réseau.\n- Proposition d'une solution de modernisation par irrigation localisée.\n- Élaboration des paramètres de dimensionnement d'un système goutte-à-goutte pour une exploitation de citronniers.",
+      "m": "- Diagnostic technique et socio-économique du périmètre.\n- Évaluation des performances du système d'irrigation.\n- Analyse des contraintes de gestion et de distribution de l'eau.\n- Étude des besoins hydriques du citronnier.\n- Dimensionnement d'un réseau d'irrigation goutte-à-goutte.",
+      "o": "Évaluer le fonctionnement du périmètre irrigué existant et étudier la faisabilité technique d'un système d'irrigation goutte-à-goutte adapté aux besoins hydriques des cultures.",
+      "s": "Étude diagnostique du périmètre irrigué de Kombissiri et proposition d'une solution de modernisation par irrigation localisée, visant à améliorer les performances hydrauliques et l'utilisation durable de l'eau en agriculture.",
+      "t": "Diagnostic et modernisation du périmètre irrigué de Kombissiri",
+      "u": "- Approche PER (Processus d'Évaluation Rapide).\n- Enquêtes de terrain et collecte de données.\n- Indicateurs de performance des périmètres irrigués.\n- Méthodes de calcul des besoins en eau et de dimensionnement hydraulique."
     }
   ]
 }
