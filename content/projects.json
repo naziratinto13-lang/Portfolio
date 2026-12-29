@@ -177,6 +177,25 @@
       "o": "Exploiter les données géographiques pour produire des analyses spatiales, cartographier des phénomènes environnementaux et appuyer des études techniques.",
       "k": "- SIG.\n- Analyse spatiale.\n- Cartographie.\n- Gestion de données géographiques.\n- Production de cartes professionnelles.",
       "u": "QGIS, ENVI"
+    },
+    {
+      "draft": false,
+      "c": "Sabou, commune rurale du Centre-Ouest du Burkina Faso (61 836 habitants en 2019), ne dispose d'aucun système structuré de gestion des déchets. Les dépôts sauvages et le brûlage à ciel ouvert posent des problèmes sanitaires et environnementaux.",
+      "media": [
+        {
+          "k": "photo",
+          "video_file": "/Portfolio/uploads/projet-fin-d-études-master.mp4",
+          "cap": "Tri des déchets collectés"
+        }
+      ],
+      "f": "C",
+      "k": "Enquêtes de terrain, caractérisation des déchets, cartographie SIG, dimensionnement, analyse financière et multicritère, évaluation environnementale et sociale, travail en équipe et rédaction technique.",
+      "l": ". Déchets caractérisés : 54,8 % d'inertes et 41,03 % de matières putrescibles.\n. Unité de compostage d'environ 352 t/an à l'horizon 2040.\n. Investissement de 180,98 millions FCFA HT, VAN de +28,6 millions FCFA, TRI de 13,5 %, récupération en 3,61 ans.\n. Pavés et méthanisation non rentables (VAN négatives).\nSolution proposée en conclusion : valorisation organique, complétée par la vente des plastiques et des métaux.",
+      "m": "\n. Revue documentaire, enquêtes auprès de 90 ménages, entretiens et observations de terrain.\n. Caractérisation des déchets inspirée de la méthode MODECOM.\n. Analyse SWOT, projections et dimensionnement des ouvrages.\n. Analyse financière (VAN, TRI, indice de profitabilité, délai de récupération) et analyse multicritère.\n. Étude d'impact (matrices de Léopold et de Fecteau) et plan de gestion environnementale et sociale.",
+      "o": "Contribuer à l'amélioration du cadre de vie de la population. Il s'agit précisément :\n\nd'identifier une filière à fort potentiel économique et social ;\nde la concevoir, de la pré-collecte au traitement ;\nd'évaluer sa faisabilité économique et ses impacts environnementaux et sociaux.",
+      "s": "L'étude propose un système intégré de gestion des déchets solides pour la ville de Sabou et ses environs, à l'horizon 2040. Trois filières ont été comparées : compostage, pavés à base de plastique recyclé et méthanisation. Le compostage est retenu, avec un score de 78/100 et une rentabilité positive.",
+      "t": "Projet Intégrateur: conception d'un système de gestion des déchets solides de la commune de Sabou",
+      "u": "Kobo Collect, QGIS, Google Earth, Excel et Word."
     }
   ]
 }
