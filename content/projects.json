@@ -215,6 +215,24 @@
       "s": "Étude diagnostique du périmètre irrigué de Kombissiri et proposition d'une solution de modernisation par irrigation localisée, visant à améliorer les performances hydrauliques et l'utilisation durable de l'eau en agriculture.",
       "t": "Diagnostic et modernisation du périmètre irrigué de Kombissiri",
       "u": "- Approche PER (Processus d'Évaluation Rapide).\n- Enquêtes de terrain et collecte de données.\n- Indicateurs de performance des périmètres irrigués.\n- Méthodes de calcul des besoins en eau et de dimensionnement hydraulique."
+    },
+    {
+      "draft": false,
+      "c": "La variabilité des précipitations, la hausse des températures et l'augmentation de l'évapotranspiration influencent les régimes hydrologiques et les volumes d'eau disponibles dans les retenues. Ces évolutions représentent des enjeux importants pour la production hydroélectrique et la gestion des ressources en eau au Burkina Faso.",
+      "media": [
+        {
+          "k": "pdf",
+          "src": "https://drive.google.com/file/d/11Sa_NtiKoFwYjLxQBDj3yeAZrcpsiJ0r/view?usp=sharing"
+        }
+      ],
+      "f": "D",
+      "k": "Hydrologie · Ressources en eau · Changement climatique · Hydraulique des barrages · Gestion intégrée des ressources en eau · Analyse de la vulnérabilité climatique · Adaptation climatique.",
+      "l": "- Mise en évidence des mécanismes par lesquels les changements climatiques affectent les apports hydriques et la production hydroélectrique.\n- Identification des risques associés à la diminution des ressources en eau, à l'évaporation et à la sédimentation.\n- Analyse de la vulnérabilité du barrage de Bagré.\n- Identification de stratégies d'adaptation : gestion intégrée des ressources en eau, suivi hydrométéorologique, protection des bassins versants et diversification énergétique.",
+      "m": "- Analyse des effets des variations climatiques sur le cycle hydrologique.\n- Étude des modifications des régimes de précipitations et d'écoulement.\n- Analyse de la relation entre disponibilité en eau et production hydroélectrique.\n- Étude de cas du barrage de Bagré.\n- Identification des mesures d'adaptation et de gestion durable des ressources en eau.",
+      "o": "Analyser les incidences des changements climatiques sur les ressources hydriques et la productivité hydroélectrique, puis identifier des mesures d'adaptation permettant de renforcer la résilience des infrastructures.",
+      "s": "Analyse des effets du changement climatique sur la disponibilité des ressources en eau et les performances des barrages hydroélectriques, avec une étude de cas consacrée au barrage de Bagré, au Burkina Faso.",
+      "t": "Impact du changement climatique sur la productivité des barrages hydroélectriques et la disponibilité en eau",
+      "u": "- Analyse documentaire et bibliographique.\n- Équations hydrauliques de calcul de la puissance hydroélectrique.\n- Analyse des paramètres climatiques et hydrologiques.\n- Étude de cas et analyse comparative des stratégies d'adaptation."
     }
   ]
 }
