@@ -188,7 +188,7 @@
           "cap": "Tri des déchets collectés"
         }
       ],
-      "f": "C",
+      "f": "I",
       "k": "Enquêtes de terrain, caractérisation des déchets, cartographie SIG, dimensionnement, analyse financière et multicritère, évaluation environnementale et sociale, travail en équipe et rédaction technique.",
       "l": ". Déchets caractérisés : 54,8 % d'inertes et 41,03 % de matières putrescibles.\n. Unité de compostage d'environ 352 t/an à l'horizon 2040.\n. Investissement de 180,98 millions FCFA HT, VAN de +28,6 millions FCFA, TRI de 13,5 %, récupération en 3,61 ans.\n. Pavés et méthanisation non rentables (VAN négatives).\nSolution proposée en conclusion : valorisation organique, complétée par la vente des plastiques et des métaux.",
       "m": "\n. Revue documentaire, enquêtes auprès de 90 ménages, entretiens et observations de terrain.\n. Caractérisation des déchets inspirée de la méthode MODECOM.\n. Analyse SWOT, projections et dimensionnement des ouvrages.\n. Analyse financière (VAN, TRI, indice de profitabilité, délai de récupération) et analyse multicritère.\n. Étude d'impact (matrices de Léopold et de Fecteau) et plan de gestion environnementale et sociale.",
@@ -233,6 +233,11 @@
       "s": "Analyse des effets du changement climatique sur la disponibilité des ressources en eau et les performances des barrages hydroélectriques, avec une étude de cas consacrée au barrage de Bagré, au Burkina Faso.",
       "t": "Impact du changement climatique sur la productivité des barrages hydroélectriques et la disponibilité en eau",
       "u": "- Analyse documentaire et bibliographique.\n- Équations hydrauliques de calcul de la puissance hydroélectrique.\n- Analyse des paramètres climatiques et hydrologiques.\n- Étude de cas et analyse comparative des stratégies d'adaptation."
+    },
+    {
+      "draft": false,
+      "t": "Etat des lieux de la commune de Loumbila",
+      "f": "I"
     }
   ]
 }
